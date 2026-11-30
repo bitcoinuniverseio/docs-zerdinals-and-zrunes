@@ -181,8 +181,28 @@ h1[data-page-title],
   width: max-content;
   min-width: 100%;
 }
-.sl-markdown-content :is(th, td) {
+.sl-markdown-content :is(th, td),
+.sl-markdown-content :is(th, td):first-child,
+.sl-markdown-content :is(th, td):last-child {
+  padding-inline: 0.9rem !important;
+  padding-block: 0.65rem !important;
   border: 1px solid var(--sl-color-hairline);
+  vertical-align: top;
+  line-height: 1.5;
+  text-align: start;
+}
+.sl-markdown-content thead th {
+  background: var(--sl-color-gray-7);
+  color: var(--sl-color-white);
+  font-weight: 640;
+}
+@media (max-width: 48rem) {
+  .sl-markdown-content :is(th, td),
+  .sl-markdown-content :is(th, td):first-child,
+  .sl-markdown-content :is(th, td):last-child {
+    padding-inline: 0.65rem !important;
+    padding-block: 0.55rem !important;
+  }
 }
 .sl-markdown-content tr:nth-child(2n) {
   background: transparent;

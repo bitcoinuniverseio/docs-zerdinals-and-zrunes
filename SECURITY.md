@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 If you believe you have found a security problem in the product at
-zrunes.io, in its public API, or in anything this documentation describes,
+zordinals.run, in its public API, or in anything this documentation describes,
 report it privately:
 
 1. Use GitHub private vulnerability reporting on this repository
