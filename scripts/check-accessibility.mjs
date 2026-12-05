@@ -41,6 +41,15 @@ const PREFIX = '/docs-zerdinals-and-zrunes'
 // point: an unaudited page should be a decision rather than an oversight.
 const ALL_ROUTES = [
   '/',
+  '/start/',
+  '/understand/',
+  '/create/',
+  '/market/',
+  '/own/',
+  '/verify/',
+  '/protocols/',
+  '/developers/',
+  '/help/',
   '/start/what-this-is/',
   '/start/finding-your-way-around/',
   '/start/safety/',
