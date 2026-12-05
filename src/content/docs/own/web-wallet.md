@@ -8,21 +8,27 @@ can and cannot do, and how to keep it safe.
 
 ## What it is
 
-Open **Connect a wallet**. Noir Wallet is the recommended first entry; the
-**Web Wallet** is the second, marked **No extension needed**. Nothing to
-install: it creates a Zcash transparent account in your browser and keeps
-the keys there.
+Open **Connect a wallet**. On desktop browsers, Noir Wallet is offered for
+paying ZEC invoices (desktop Chrome extension only; it does not sign Zordinals,
+ZRunes, or marketplace orders), while the **Web Wallet** is marked
+**No extension needed** and handles in-browser protocol and marketplace
+signing. On mobile browsers, **Web Wallet** is promoted first because desktop
+extensions cannot be installed on phones. Nothing to install: it creates a
+Zcash transparent account in your browser and keeps the keys encrypted there.
 
-Press **Set up** to create or import one, or **Open** once it exists. Its
-view opens in the same dialog, with **Back** to return to the list:
+Press **Set up** to create or import one, or **Open** once it exists. Clicking
+**Manage wallet** while connected to Web Wallet opens this panel directly, with
+**Switch wallet** or **Back** to return to the picker:
 
 ```text
-Create Web Wallet ..... new 24-word recovery phrase, shown once
-Import Web Wallet ..... restore one you already have (12 to 24 words)
-Connect Web Wallet .... use it as the connected address
-View Balance .......... the ZEC its address holds, from the node
-Show recovery phrase .. asks for the password, then shows the words
-Remove Wallet ......... deletes the browser copy, after a confirmation
+Create Web Wallet ........ new 24-word recovery phrase, shown once
+Import Web Wallet ........ restore one you already have (12 to 24 words)
+Connect Web Wallet ....... use it as the connected address
+View balance ............. the ZEC its address holds, from the node
+Show recovery phrase ..... asks for the password, then shows the words
+Change password .......... re-encrypts the local vault with a new password
+Export encrypted backup .. downloads a versioned AES-256-GCM backup file
+Remove wallet ............ deletes the browser copy, after a confirmation
 ```
 
 Going **Back** or closing the dialog in the middle of a step ends that
