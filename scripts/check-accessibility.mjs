@@ -71,6 +71,7 @@ const ALL_ROUTES = [
   '/create/signing-availability/',
   '/own/portfolio/',
   '/own/web-wallet/',
+  '/own/chrome-extension/',
   '/own/send-a-zerdinal/',
   '/own/protect/',
   '/own/recovery/',
@@ -138,7 +139,28 @@ if (args.get('routes') === undefined) {
 const WIDTHS = [375, 1440]
 const SCHEMES = ['light', 'dark']
 
-const browser = await chromium.launch()
+async function gotoStable(context, pageRef, url) {
+  let lastError
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await pageRef.current.goto(url, { waitUntil: 'domcontentloaded', timeout: 60_000 })
+      await pageRef.current.evaluate(() => document.fonts?.ready).catch(() => {})
+      return response
+    } catch (error) {
+      lastError = error
+      if (attempt < 2 && error?.name === 'TimeoutError') {
+        await pageRef.current.close().catch(() => {})
+        pageRef.current = await context.newPage()
+        continue
+      }
+      throw error
+    }
+  }
+  throw lastError
+}
+
+const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+const browser = await chromium.launch(executablePath ? { executablePath } : undefined)
 const failures = []
 let renders = 0
 
@@ -149,16 +171,16 @@ for (const colorScheme of SCHEMES) {
       viewport: { width, height: 900 },
       reducedMotion: 'reduce',
     })
-    const page = await context.newPage()
+    const pageRef = { current: await context.newPage() }
     for (const route of routes) {
       const url = `${BASE}${PREFIX}${route}`
-      const response = await page.goto(url, { waitUntil: 'networkidle' })
+      const response = await gotoStable(context, pageRef, url)
       if (response === null || !response.ok()) {
         failures.push(`${colorScheme} ${width} ${route}: ${response?.status() ?? 'no response'}`)
         continue
       }
-      await page.addScriptTag({ path: AXE_PATH })
-      const result = await page.evaluate(
+      await pageRef.current.addScriptTag({ path: AXE_PATH })
+      const result = await pageRef.current.evaluate(
         async () => await window.axe.run(document, { resultTypes: ['violations'] }),
       )
       renders += 1
@@ -167,7 +189,7 @@ for (const colorScheme of SCHEMES) {
           `${colorScheme} ${width} ${route}: ${violation.id} (${violation.impact}) on ${violation.nodes.length} element(s)\n      ${violation.help}`,
         )
       }
-      const overflow = await page.evaluate(
+      const overflow = await pageRef.current.evaluate(
         () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
       )
       // One pixel of slack for subpixel rounding, and no more.
@@ -188,17 +210,17 @@ for (const colorScheme of SCHEMES) {
       } })
     })
     try {
-      await page.goto(`${BASE}${PREFIX}/create/signing-availability/`, { waitUntil: 'networkidle' })
-      await page.getByRole('button', { name: 'Search', exact: true }).click()
-      await page.getByRole('textbox', { name: 'Search', exact: true }).fill('readiness')
-      const result = page.locator('.pagefind-ui__result-link').first()
+      await gotoStable(context, pageRef, `${BASE}${PREFIX}/create/signing-availability/`)
+      await pageRef.current.getByRole('button', { name: 'Search', exact: true }).click()
+      await pageRef.current.getByRole('textbox', { name: 'Search', exact: true }).fill('readiness')
+      const result = pageRef.current.locator('.pagefind-ui__result-link').first()
       await result.waitFor({ state: 'visible', timeout: 15000 })
       if (!versionedWorkerLoaded) throw new Error('Search did not load the versioned worker')
       const href = await result.getAttribute('href')
       if (!new URL(href, BASE).pathname.startsWith(PREFIX + '/')) throw new Error('Search result left the self-hosted docs path')
       await result.click()
-      await page.waitForLoadState('networkidle')
-      if (!new URL(page.url()).pathname.startsWith(PREFIX + '/')) throw new Error('Search navigation left the docs path')
+      await pageRef.current.waitForLoadState('domcontentloaded')
+      if (!new URL(pageRef.current.url()).pathname.startsWith(PREFIX + '/')) throw new Error('Search navigation left the docs path')
     } catch (error) {
       failures.push(`${colorScheme} ${width} search: ${error.message}`)
     }

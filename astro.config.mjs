@@ -112,6 +112,7 @@ export default defineConfig({
           items: [
             { label: 'Portfolio and watchlists', slug: 'own/portfolio' },
             { label: 'The Web Wallet', slug: 'own/web-wallet' },
+            { label: 'Browser extensions and Companion', slug: 'own/chrome-extension' },
             { label: 'The Shielded Bitcoin wallet', slug: 'own/shielded-bitcoin' },
             { label: 'Send a Zordinal', slug: 'own/send-a-zerdinal' },
             { label: 'Protect asset-bearing outputs', slug: 'own/protect' },
