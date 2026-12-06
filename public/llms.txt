@@ -43,6 +43,7 @@ src/content/docs/.
 
 - [Portfolio and watchlists](https://zordinals.run/docs-zerdinals-and-zrunes/own/portfolio/)
 - [The Web Wallet](https://zordinals.run/docs-zerdinals-and-zrunes/own/web-wallet/)
+- [Browser extensions and Zordinals Companion](https://zordinals.run/docs-zerdinals-and-zrunes/own/chrome-extension/)
 - [The Shielded Bitcoin wallet](https://zordinals.run/docs-zerdinals-and-zrunes/own/shielded-bitcoin/)
 - [Send a Zordinal](https://zordinals.run/docs-zerdinals-and-zrunes/own/send-a-zerdinal/)
 - [Protect asset-bearing outputs](https://zordinals.run/docs-zerdinals-and-zrunes/own/protect/)
