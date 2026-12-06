@@ -139,11 +139,28 @@ if (args.get('routes') === undefined) {
 const WIDTHS = [375, 1440]
 const SCHEMES = ['light', 'dark']
 
-const browser = await chromium.launch()
+async function gotoStable(page, url) {
+  let lastError
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      const response = await page.goto(url, { waitUntil: 'load', timeout: 45_000 })
+      await page.evaluate(() => document.fonts?.ready).catch(() => {})
+      return response
+    } catch (error) {
+      lastError = error
+      if (attempt === 0 && error?.name === 'TimeoutError') continue
+      throw error
+    }
+  }
+  throw lastError
+}
+
+const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+const browser = await chromium.launch(executablePath ? { executablePath } : undefined)
 const failures = []
 let renders = 0
 
-for (const colorScheme of SCHEMES) {
+async function auditScheme(colorScheme) {
   for (const width of WIDTHS) {
     const context = await browser.newContext({
       colorScheme,
@@ -153,7 +170,7 @@ for (const colorScheme of SCHEMES) {
     const page = await context.newPage()
     for (const route of routes) {
       const url = `${BASE}${PREFIX}${route}`
-      const response = await page.goto(url, { waitUntil: 'networkidle' })
+      const response = await gotoStable(page, url)
       if (response === null || !response.ok()) {
         failures.push(`${colorScheme} ${width} ${route}: ${response?.status() ?? 'no response'}`)
         continue
@@ -189,7 +206,7 @@ for (const colorScheme of SCHEMES) {
       } })
     })
     try {
-      await page.goto(`${BASE}${PREFIX}/create/signing-availability/`, { waitUntil: 'networkidle' })
+      await gotoStable(page, `${BASE}${PREFIX}/create/signing-availability/`)
       await page.getByRole('button', { name: 'Search', exact: true }).click()
       await page.getByRole('textbox', { name: 'Search', exact: true }).fill('readiness')
       const result = page.locator('.pagefind-ui__result-link').first()
@@ -198,7 +215,7 @@ for (const colorScheme of SCHEMES) {
       const href = await result.getAttribute('href')
       if (!new URL(href, BASE).pathname.startsWith(PREFIX + '/')) throw new Error('Search result left the self-hosted docs path')
       await result.click()
-      await page.waitForLoadState('networkidle')
+      await page.waitForLoadState('load')
       if (!new URL(page.url()).pathname.startsWith(PREFIX + '/')) throw new Error('Search navigation left the docs path')
     } catch (error) {
       failures.push(`${colorScheme} ${width} search: ${error.message}`)
@@ -206,6 +223,8 @@ for (const colorScheme of SCHEMES) {
     await context.close()
   }
 }
+
+await Promise.all(SCHEMES.map((colorScheme) => auditScheme(colorScheme)))
 
 await browser.close()
 
