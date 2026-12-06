@@ -71,6 +71,7 @@ const ALL_ROUTES = [
   '/create/signing-availability/',
   '/own/portfolio/',
   '/own/web-wallet/',
+  '/own/chrome-extension/',
   '/own/send-a-zerdinal/',
   '/own/protect/',
   '/own/recovery/',
