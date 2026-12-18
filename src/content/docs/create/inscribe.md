@@ -164,7 +164,10 @@ arrow keys move between cells, Home and End jump to the first and last cell
 of the window, and Space or Enter selects the focused cell. A "List of blocks
 in this window" disclosure under the map names every cell with its status and
 a Select button, for screen readers or anyone who prefers a list. Previous,
-Next, Latest and a "Jump to block" field move between windows.
+Next, Latest and a "Jump to block" field move between windows. A jump opens
+the window that holds the block, outlines the block and shows it in the
+inspector. The address then carries `?block=` with the height, so you can share
+a link to that block.
 
 A selection can also be typed: heights and inclusive ranges separated by
 commas, spaces or new lines (`0, 7, 100-124`, lower height first). A
