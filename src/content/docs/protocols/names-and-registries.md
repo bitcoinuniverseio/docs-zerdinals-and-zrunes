@@ -39,6 +39,12 @@ The Names Hub resolves labels across both major Zcash naming systems:
 They are not the same kind of integration, and the difference matters when
 you use them.
 
+## Typing a name
+
+The ending you type picks the registry. `alice.me` is a ZcashMe name; `alice.zcash`, `.zec`, `.private`, `.secure` and `.safe` are ZcashNames names. A name without an ending uses the registry selected on the page, and under ZcashNames it gets `.zcash`.
+
+A name may use letters, numbers and hyphens, up to 63 characters before the ending. The page says what to change before it checks anything, so a mistyped name never sends a request.
+
 `zcashnames-zns1` has a market. Names can be registered, updated, transferred,
 listed for sale, delisted and bought, each as a command the owner signs with
 their registry key and sends as a payment to the registrar. The Names market
