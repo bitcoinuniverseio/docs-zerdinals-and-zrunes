@@ -72,7 +72,7 @@ one to point you at.
 
 The Market navigation lists every destination the market serves: Overview,
 Zordinals, Collections, NFTs, ZRC-20, ZRunes, zkMap, Names and Activity, with
-Offers, Auctions, Cart, My listings, Relay Router and Licenses alongside them
+Offers, Auctions, Cart, My listings, Best price and Licenses alongside them
 on the advanced surfaces. The list is not written out separately on each
 screen: every surface reads the same registry, so a destination that is
 served is a destination you can reach. Names had a page nobody could navigate
