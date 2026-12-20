@@ -3,17 +3,23 @@ title: The record of what has been written into Zcash
 description: "The record of what has been written into Zcash, read from a node the operators run. Documentation for collectors, creators, and developers who need the chain facts."
 template: splash
 hero:
-  title: The record of what has been written into Zcash
-  tagline: Zordinals inscriptions, ZRunes, ZRC-20 tokens, and collections, read from the chain by first-party infrastructure and shown with their proof. This is the documentation for the product at zordinals.run.
+  title: Art, tokens and runes on Zcash
+  tagline: Guides for collectors, creators and builders on zordinals.run.
   image:
-    alt: 'The product mark: a square split by a diagonal, the transparent half filled, the shielded half outlined'
-    file: ../../../public/mark.svg
+    html: |
+      <a class="zz-hero-art" href="https://zordinals.run/nfts/zgods" aria-label="ZGODS, a collection inscribed on Zcash. Open it on zordinals.run">
+        <img src="/api/nfts/collections/zgods/items/1/image" alt="" width="200" height="200" loading="eager" decoding="async" />
+        <img src="/api/nfts/collections/zgods/items/2/image" alt="" width="200" height="200" loading="eager" decoding="async" />
+        <img src="/api/nfts/collections/zgods/items/3/image" alt="" width="200" height="200" loading="eager" decoding="async" />
+        <img src="/api/nfts/collections/zgods/items/4/image" alt="" width="200" height="200" loading="eager" decoding="async" />
+        <span class="zz-hero-chip">ZGODS · live from the chain</span>
+      </a>
   actions:
-    - text: Open the product
+    - text: Open zordinals.run
       link: https://zordinals.run
       icon: external
       variant: primary
-    - text: What this is
+    - text: Start here
       link: /docs-zerdinals-and-zrunes/start/what-this-is/
       icon: right-arrow
       variant: secondary
@@ -27,17 +33,17 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
   <LinkCard
     title="I collect"
     href="/docs-zerdinals-and-zrunes/start/safety/"
-    description="Start with the one way people lose these assets, then learn what your addresses hold and how to watch them."
+    description="Keep your art safe, then watch what you own."
   />
   <LinkCard
     title="I create"
     href="/docs-zerdinals-and-zrunes/create/inscribe/"
-    description="Inscribe a Zordinal or etch a ZRune. The flows, the fees, and exactly what is available today."
+    description="Inscribe a Zordinal, launch a token or etch a ZRune."
   />
   <LinkCard
     title="I build"
     href="/docs-zerdinals-and-zrunes/developers/api/"
-    description="Read the public HTTP API, the architecture, and the normative protocol specifications."
+    description="The public API, the architecture and the protocol specs."
   />
 </CardGrid>
 
@@ -45,33 +51,24 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
 <CardGrid>
   <Card title="Read from the chain, by us" icon="approve-check">
-    Every figure on zordinals.run comes from a Zcash node and an indexer the same
-    team operates. Nothing is quoted from a third party and nothing is
-    estimated. Where the chain has not been read in full, the product says so
-    instead of showing an empty catalogue.
+    Every figure comes from a Zcash node and indexer the team runs.
   </Card>
-  <Card title="The shielded pool is a state, not a gap" icon="seti:lock">
-    An artifact spent into a shielded pool provably exists and cannot be
-    observed. The product records that as a terminal state and never guesses a
-    shielded owner. [How that works](/docs-zerdinals-and-zrunes/understand/transparent-and-shielded/).
+  <Card title="Shielded means private, not missing" icon="seti:lock">
+    Art moved into a shielded pool still exists; nobody can see who holds it.
+    [How](/docs-zerdinals-and-zrunes/understand/transparent-and-shielded/)
   </Card>
-  <Card title="Two ZRC-20 readings, both named" icon="seti:json">
-    Two independent rule sets read the same blocks and disagree about some
-    tokens. The product computes both, shows both, and marks every figure with
-    the reading it came from. [Why](/docs-zerdinals-and-zrunes/understand/zrc-20/).
+  <Card title="Two ZRC-20 readings, both shown" icon="seti:json">
+    Two rule sets read the same blocks. Every figure names its reading.
+    [Why](/docs-zerdinals-and-zrunes/understand/zrc-20/)
   </Card>
-  <Card title="Honest availability" icon="information">
-    Creating and transferring require wallet signing that is still gated;
-    the product and these docs say so plainly rather than showing controls
-    that cannot finish. [Current status](/docs-zerdinals-and-zrunes/start/status/).
+  <Card title="What works today" icon="information">
+    Each page says plainly what is live.
+    [Current status](/docs-zerdinals-and-zrunes/start/status/)
   </Card>
 </CardGrid>
 
-## Safety in one paragraph
+## Keep your art safe
 
-An inscription or a ZRune balance lives on one specific transparent output,
-and that output also holds a small amount of ZEC. A wallet that does not know
-about inscriptions can spend it as a fee or as change, and the asset goes with
-it. Keep artifact addresses separate from spending addresses, and check what
-an output carries before you spend it.
-[The sixty-second version](/docs-zerdinals-and-zrunes/start/safety/).
+Art and ZRune balances sit on a small amount of ZEC. A wallet that does not
+know about them can spend that ZEC, and the art goes with it. Keep art in its
+own address. [The sixty-second version](/docs-zerdinals-and-zrunes/start/safety/)
