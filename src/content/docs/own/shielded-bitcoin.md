@@ -13,7 +13,7 @@ app's network selector:
 | --- | --- |
 | Mainnet | Bitcoin mainnet |
 | Testnet | Bitcoin Signet (test coins only) |
-| Regtest | Lab Signet, Universe's private test chain (for Universe's own testing; not served on zrunes.io) |
+| Regtest | Lab Signet, Universe's private test chain (for Universe's own testing; not served on zordinals.run) |
 
 :::caution[Deposits are not open yet]
 Shielded Bitcoin covers private transfers inside the shielded pool. Moving

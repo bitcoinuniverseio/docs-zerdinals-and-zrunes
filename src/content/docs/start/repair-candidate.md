@@ -83,7 +83,7 @@ height 1 is qualified for the exact implementation it runs.
 The wallet in that browser journey was a controlled local build of the
 qualified wallet release plus the fixes it needed; it proves the product
 on testnet and is not a claim that the Chrome Web Store distributes that
-build. The connected-wallet path on zrunes.io stays closed until it does.
+build. The connected-wallet path on zordinals.run stays closed until it does.
 
 Defects found on the way and repaired in the product: two orders prepared
 close together could spend the same funding; a completed send was listed

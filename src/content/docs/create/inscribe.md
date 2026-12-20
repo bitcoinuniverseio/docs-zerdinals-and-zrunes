@@ -164,7 +164,10 @@ arrow keys move between cells, Home and End jump to the first and last cell
 of the window, and Space or Enter selects the focused cell. A "List of blocks
 in this window" disclosure under the map names every cell with its status and
 a Select button, for screen readers or anyone who prefers a list. Previous,
-Next, Latest and a "Jump to block" field move between windows.
+Next, Latest and a "Jump to block" field move between windows. A jump opens
+the window that holds the block, outlines the block and shows it in the
+inspector. The address then carries `?block=` with the height, so you can share
+a link to that block.
 
 A selection can also be typed: heights and inclusive ranges separated by
 commas, spaces or new lines (`0, 7, 100-124`, lower height first). A
@@ -281,3 +284,21 @@ checkable against a Zcash node.
 - [Fees and confirmation](/docs-zerdinals-and-zrunes/create/fees/)
 - [Signing availability](/docs-zerdinals-and-zrunes/create/signing-availability/)
 - [Zordinals v1 specification](/docs-zerdinals-and-zrunes/protocols/zerdinals-v1/)
+
+## Prepared drafts: candidate update
+
+This update awaits release qualification.
+
+Search for `inscribe text "your text"` to prepare exact text bytes, then choose
+an address and review. `resume draft` reopens the saved inscription editor.
+New file and text drafts retain their recipient on this device when browser
+storage is available. A save failure says to keep the tab open.
+
+Upload, camera files and pasted files use the same content checks. Original
+bytes stay unchanged. Camera support depends on the browser and device.
+Voice and automatic photo/document extraction are not available in this update.
+A draft is never a sent or accepted inscription.
+
+For minting, `mint zrune NAME` opens the existing asset lookup.
+`mint zrc-20 TICK` shows real matches for you to choose. Review the token,
+reading, amount, recipient and fees before creating an order.

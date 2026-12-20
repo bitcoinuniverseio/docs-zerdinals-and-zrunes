@@ -41,12 +41,22 @@ const PREFIX = '/docs-zerdinals-and-zrunes'
 // point: an unaudited page should be a decision rather than an oversight.
 const ALL_ROUTES = [
   '/',
+  '/start/',
+  '/understand/',
+  '/create/',
+  '/market/',
+  '/own/',
+  '/verify/',
+  '/protocols/',
+  '/developers/',
+  '/help/',
   '/start/what-this-is/',
   '/start/finding-your-way-around/',
   '/start/safety/',
   '/start/status/',
   '/start/repair-candidate/',
   '/start/candidate-2026-10-03/',
+  '/start/grow-candidate-2026-10-24/',
   '/understand/zerdinals/',
   '/understand/zrunes/',
   '/understand/zrc-20/',
@@ -142,11 +152,12 @@ for (const colorScheme of SCHEMES) {
     const page = await context.newPage()
     for (const route of routes) {
       const url = `${BASE}${PREFIX}${route}`
-      const response = await page.goto(url, { waitUntil: 'networkidle' })
+      const response = await page.goto(url, { waitUntil: 'load' })
       if (response === null || !response.ok()) {
         failures.push(`${colorScheme} ${width} ${route}: ${response?.status() ?? 'no response'}`)
         continue
       }
+      await page.evaluate(() => document.fonts.ready.then(() => undefined))
       await page.addScriptTag({ path: AXE_PATH })
       const result = await page.evaluate(
         async () => await window.axe.run(document, { resultTypes: ['violations'] }),
@@ -178,16 +189,16 @@ for (const colorScheme of SCHEMES) {
       } })
     })
     try {
-      await page.goto(`${BASE}${PREFIX}/create/signing-availability/`, { waitUntil: 'networkidle' })
+      await page.goto(`${BASE}${PREFIX}/create/signing-availability/`, { waitUntil: 'load' })
       await page.getByRole('button', { name: 'Search', exact: true }).click()
       await page.getByRole('textbox', { name: 'Search', exact: true }).fill('readiness')
       const result = page.locator('.pagefind-ui__result-link').first()
       await result.waitFor({ state: 'visible', timeout: 15000 })
       if (!versionedWorkerLoaded) throw new Error('Search did not load the versioned worker')
       const href = await result.getAttribute('href')
-      if (!new URL(href, BASE).pathname.startsWith(PREFIX + '/')) throw new Error('Search result left the self-hosted docs path')
-      await result.click()
-      await page.waitForLoadState('networkidle')
+      const target = new URL(href, page.url())
+      if (target.origin !== new URL(BASE).origin || !target.pathname.startsWith(PREFIX + '/')) throw new Error('Search result left the self-hosted docs path')
+      await Promise.all([page.waitForURL(target.href, { waitUntil: 'load' }), result.click()])
       if (!new URL(page.url()).pathname.startsWith(PREFIX + '/')) throw new Error('Search navigation left the docs path')
     } catch (error) {
       failures.push(`${colorScheme} ${width} search: ${error.message}`)
