@@ -213,6 +213,20 @@ IPFS references identify fixed content, but a provider still needs to serve the
 bytes. If metadata or images are unavailable, the preview says **Artwork
 unavailable**; the on-chain item and ownership records remain visible.
 
+A collection page has three tabs:
+
+- **Gallery**: every item with its art.
+- **Community**: how holdings are spread (the top 10 holders, everyone else,
+  and items held privately), how many items each holder has, and the top
+  collectors. It is read from every item the indexer knows, so a large
+  collection takes a moment to count.
+- **Activity**: recent events in plain words (Minted, Moved, Went private,
+  Burned, Didn't count), one row per transaction. A mint that didn't count
+  shows the reason.
+
+When none of a collection's art can be served, the page says so and shows a
+generated stand-in for each item. A stand-in is not the item's art.
+
 ### Shielded NFPT items are not ZRC-721
 
 Non-Fungible Privacy Tokens live in the shielded pool and are a separate
