@@ -3,9 +3,6 @@ title: Create tokens and collections
 description: "Assemble exact ZRC-20 and ZRC-721 inscription bytes, check them against the live reader, then hand them to the ordinary inscription flow that any Zcash wallet can fund."
 ---
 
-**Outcome:** you will know what the two guided creation pages build, what
-their preflight checks prove, and what still depends on block order.
-
 ## ZRC-20 tokens
 
 Open **Mint**, or go to `/create/token`. The older `/tokens/create` address

@@ -3,9 +3,6 @@ title: Interruptions and recovery
 description: "One coherent model for outages, stale data, chain reorganizations, and resuming interrupted orders, plus how to verify the record for yourself after any interruption."
 ---
 
-**Outcome:** you will know what every interruption means, what is at risk in
-each one (usually nothing), and how to resume.
-
 ## The first thing to know
 
 Nothing recorded on the chain is affected by any outage of this product.

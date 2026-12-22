@@ -3,10 +3,6 @@ title: ZRunes
 description: "What a ZRune is, the block height at which ZRunes v1 activated on mainnet, how to tell a ZRune v1 from another project using the same name, and how a balance is burned by protocol rule."
 ---
 
-**You will get from this page:** what a ZRune v1 is, how to read its
-activation state from the chain yourself, and how to tell it apart from other
-projects on Zcash that use the same name.
-
 ## Plain language
 
 ZRunes are transparent fungible assets issued through a Zcash metaprotocol. A

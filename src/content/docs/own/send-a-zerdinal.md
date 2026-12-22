@@ -3,9 +3,6 @@ title: Send a Zordinal
 description: "Moving an artifact you hold to another transparent address: one transaction, why the recipient is always the first output, and what else travels with it."
 ---
 
-**Outcome:** you will be able to send an artifact you hold, and you will know
-before you sign exactly what moves and where it lands.
-
 ## Where to start
 
 Open the artifact's page, or your Portfolio's Artifacts tab. If the connected

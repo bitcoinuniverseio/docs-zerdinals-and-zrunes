@@ -3,10 +3,6 @@ title: Portfolio and watchlists
 description: "Inspect what any address holds, watch what matters to you, and see what changed since your last visit, all without an account, a connection, or a signature of any kind."
 ---
 
-**Outcome:** you will be able to see everything an address holds, follow the
-things you care about, and understand exactly what data this involves
-(little, and none of it leaves your machine).
-
 ## Inspect any address, read-only
 
 Search any transparent address and its page lists what it holds:
@@ -33,20 +29,6 @@ separate district action. The badge and the tab come from the indexer's
 claim verdict, never from the inscription's text, so a losing claim for the
 same block appears as an ordinary Zordinal. See the
 [ZkMap v1 specification](/docs-zerdinals-and-zrunes/protocols/zkmap/).
-
-## Candidate accounting and output plans
-
-The [October 3 candidate](/docs-zerdinals-and-zrunes/start/candidate-2026-10-03/)
-adds confirmed transparent accounting for a connected or watched address. Read
-in bounded batches, pause and continue at the accepted cursor, and restart after
-a chain change. Partial or unverified rows cannot export. A completed CSV carries
-the exact displayed event values and snapshot identity; basis, profit, tax and fee
-valuation remain unavailable. Reload starts a new read rather than resuming a
-saved paging checkpoint.
-
-Output composition and native spend eligibility are independent. A clean output
-classification does not grant spending authority. Split plans remain unsigned
-and unbroadcast; a missing qualified PCZT export stays unavailable.
 
 ## Watchlists
 

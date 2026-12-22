@@ -3,10 +3,6 @@ title: Transparent and shielded
 description: "Zordinals and ZRUNES live entirely in the transparent pool. What an indexer can read, which operations need a transparent address, and what shielding does to an asset."
 ---
 
-**You will get from this page:** which operations need a transparent address,
-exactly what a reader of the chain can and cannot see, and what the shielded
-pool does to an asset that enters it.
-
 This is the page to read before any other. Almost everything that surprises
 people about these assets follows from one fact: the protocols are built on
 public data, so they can only be derived from public activity.

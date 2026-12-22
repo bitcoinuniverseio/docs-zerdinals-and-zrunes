@@ -3,10 +3,6 @@ title: Ownership lives on outputs
 description: "Why owning a Zordinal or a ZRune balance means controlling one transparent output, why a single output can carry hundreds of assets, and everything that follows from it."
 ---
 
-**You will get from this page:** the single mental model that explains how
-these assets move, how they are lost, and why one output can quietly carry
-hundreds of things.
-
 ## Plain language
 
 A transparent Zcash transaction consumes outputs and creates new ones, like

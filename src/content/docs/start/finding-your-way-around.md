@@ -3,9 +3,6 @@ title: Finding your way around
 description: The seven places in the product, what each one is for, and where every older link now goes.
 ---
 
-**Outcome:** you will know which of the seven places to open for anything you
-want to do, and you will know that nothing you saved has stopped working.
-
 ## The seven places
 
 | Place | Address | What it is for |

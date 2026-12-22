@@ -178,8 +178,17 @@ h1[data-page-title],
      users can reach it. */
   display: table;
   overflow: visible;
-  width: max-content;
-  min-width: 100%;
+  width: 100%;
+}
+/* Wide tables wrap to fit first. Long identifiers and paths break instead of
+   pushing a column off the page; only a table that cannot fit scrolls. */
+.sl-markdown-content :is(th, td) {
+  min-width: 5.5rem;
+  overflow-wrap: anywhere;
+}
+.sl-markdown-content td code {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .sl-markdown-content :is(th, td),
 .sl-markdown-content :is(th, td):first-child,
@@ -338,5 +347,158 @@ h1[data-page-title],
 @media (prefers-reduced-motion: reduce) {
   .zz-hero-art img {
     transition: none;
+  }
+}
+
+/* Live status: filled by public/live-status.js from the product's answer. */
+.zz-status {
+  --zz-status-tone: var(--sl-color-gray-4);
+  margin-block: 0 1.5rem;
+}
+.zz-status[data-state='open'] {
+  --zz-status-tone: var(--sl-color-text-accent);
+}
+.zz-status[data-state='partly'],
+.zz-status[data-state='unknown'] {
+  --zz-status-tone: var(--zz-status-paused);
+}
+.zz-status-lead {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: var(--sl-text-xl);
+  font-weight: 640;
+  color: var(--sl-color-white);
+}
+.zz-status-dot {
+  flex: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--zz-status-tone);
+}
+.sl-markdown-content .zz-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+.sl-markdown-content .zz-status-grid li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: none;
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--sl-color-hairline);
+}
+.zz-status-grid li[data-state='open'] strong {
+  color: var(--sl-color-text-accent);
+}
+.zz-status-grid li[data-state='paused'] strong {
+  color: var(--zz-status-paused);
+}
+.zz-status-foot {
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+}
+:root {
+  --zz-status-paused: #f0b35c;
+}
+:root[data-theme='light'] {
+  --zz-status-paused: #8a4b00;
+}
+
+/* Paper: always dark ink on white, and every table fits the sheet. */
+@media print {
+  :root,
+  :root[data-theme='dark'],
+  :root[data-theme='light'] {
+    --sl-color-white: #111111;
+    --sl-color-gray-1: #222222;
+    --sl-color-gray-2: #333333;
+    --sl-color-gray-3: #444444;
+    --sl-color-gray-4: #666666;
+    --sl-color-gray-5: #cccccc;
+    --sl-color-gray-6: #ffffff;
+    --sl-color-gray-7: #f2f2f2;
+    --sl-color-black: #ffffff;
+    --sl-color-bg: #ffffff;
+    --sl-color-bg-nav: #ffffff;
+    --sl-color-bg-sidebar: #ffffff;
+    --sl-color-bg-inline-code: #f2f2f2;
+    --sl-color-hairline: #cccccc;
+    --sl-color-hairline-light: #cccccc;
+    --sl-color-hairline-shade: #cccccc;
+    --sl-color-text: #222222;
+    --sl-color-text-accent: #3f4f00;
+    --sl-color-text-invert: #ffffff;
+    --zz-status-paused: #8a4b00;
+    --zz-diagram-ink: #111111;
+    --zz-diagram-muted: #444444;
+    --zz-diagram-rule: #888888;
+    --zz-diagram-panel: #ffffff;
+    --zz-diagram-move: #3f4f00;
+    --zz-diagram-shielded: #14548f;
+    --zz-diagram-burn: #96201a;
+    color-scheme: light;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+  }
+  header.header,
+  nav.sidebar,
+  .right-sidebar-container,
+  mobile-starlight-toc,
+  .pagination-links,
+  .expressive-code .copy {
+    display: none !important;
+  }
+  .card .icon {
+    color: #111111 !important;
+    fill: #111111 !important;
+    border-color: #cccccc !important;
+    background: #ffffff !important;
+  }
+  .starlight-aside {
+    color: #111111 !important;
+    background: #ffffff !important;
+    border: 1px solid #666666 !important;
+  }
+  .starlight-aside * {
+    color: #111111 !important;
+  }
+  .expressive-code .frame,
+  .expressive-code pre {
+    background: #ffffff !important;
+    border: 1px solid #cccccc !important;
+  }
+  .expressive-code .header {
+    display: none !important;
+  }
+  .expressive-code pre,
+  .expressive-code code,
+  .expressive-code .ec-line,
+  .expressive-code .ec-line * {
+    white-space: pre-wrap !important;
+    overflow-wrap: anywhere;
+    color: #111111 !important;
+  }
+  .sl-markdown-content .table-scroll {
+    overflow: visible;
+  }
+  .sl-markdown-content table {
+    width: 100%;
+    table-layout: fixed;
+  }
+  .sl-markdown-content :is(th, td, td code) {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+  .sl-markdown-content tr {
+    break-inside: avoid;
   }
 }

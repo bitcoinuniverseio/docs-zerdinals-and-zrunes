@@ -3,9 +3,6 @@ title: What this is
 description: "A one-minute explanation of Zordinals, ZRunes, ZRC-20, collections, and Scan, who this documentation is for, and what this product deliberately refuses to do."
 ---
 
-**You will get from this page:** the whole product in one minute, and where to
-go next. It is written for someone who has never used an inscription product.
-
 ## The one-minute version
 
 People write things into the Zcash blockchain: images, text, and small token

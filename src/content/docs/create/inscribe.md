@@ -3,10 +3,6 @@ title: Inscribe a Zordinal
 description: The inscribe wizard, the payment that funds the whole inscription from any Zcash wallet, batch mode, and the advanced connected-wallet path.
 ---
 
-**Outcome:** you will know the whole inscribe flow, what the payment or the
-approval means, and how batches behave, so that when you run it nothing
-surprises you.
-
 :::caution[Availability today]
 The wizard is always there, so you can prepare a draft at any time. Beside
 the submit button the page says whether inscribing is open on this
