@@ -24,7 +24,7 @@
 //   --routes a comma separated subset, for a quick loop while fixing one page
 
 import { createRequire } from 'node:module'
-import { readdirSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { chromium } from 'playwright'
 
 const require = createRequire(import.meta.url)
@@ -114,7 +114,12 @@ if (args.get('routes') === undefined) {
   const walk = (directory, route) => {
     for (const entry of readdirSync(directory, { withFileTypes: true })) {
       if (entry.isDirectory()) walk(`${directory}/${entry.name}`, `${route}/${entry.name}`)
-      else if (entry.name === 'index.html') built.push(`${route}/`)
+      // A page that only forwards an old link has nothing to audit.
+      else if (
+        entry.name === 'index.html' &&
+        !readFileSync(`${directory}/${entry.name}`, 'utf8').includes('http-equiv="refresh"')
+      )
+        built.push(`${route}/`)
     }
   }
   walk('dist', '')
