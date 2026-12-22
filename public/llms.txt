@@ -77,7 +77,6 @@ src/content/docs/.
 
 ## Developers
 
-- [October 3 implementation candidate](https://zordinals.run/docs-zerdinals-and-zrunes/start/candidate-2026-10-03/)
 
 - [Architecture](https://zordinals.run/docs-zerdinals-and-zrunes/developers/architecture/)
 - [Public HTTP API](https://zordinals.run/docs-zerdinals-and-zrunes/developers/api/)
@@ -87,4 +86,3 @@ src/content/docs/.
 
 - [Frequently asked questions](https://zordinals.run/docs-zerdinals-and-zrunes/help/faq/)
 - [Known limitations](https://zordinals.run/docs-zerdinals-and-zrunes/help/known-limitations/)
-- [The admin area](https://zordinals.run/docs-zerdinals-and-zrunes/help/admin/)

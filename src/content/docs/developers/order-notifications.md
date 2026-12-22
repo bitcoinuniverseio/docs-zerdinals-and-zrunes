@@ -3,11 +3,6 @@ title: Order notifications
 description: "Signed webhooks and server-sent event streams for order progress, with signature verification examples you can run exactly as they stand, and the delivery guarantees."
 ---
 
-**You will get from this page:** how to hear about an order's progress
-without polling, how to verify that a delivery really came from this
-service, and exactly what the service will and will not do with a callback
-URL.
-
 Both channels report the same thing: the order's state transitions, exactly
 as the service journals them. Neither channel is load-bearing. An order
 completes or fails identically whether anyone is listening, and a missed

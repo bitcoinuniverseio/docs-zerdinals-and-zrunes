@@ -3,9 +3,6 @@ title: The Shielded Bitcoin wallet
 description: Hold and send private bitcoin-denominated notes on Bitcoin L1. How to create a wallet, receive, pay the network fee, send, follow a transfer, back up, restore and share read-only access.
 ---
 
-**Outcome:** you will know what the Shielded Bitcoin wallet does, how to use
-each section, and what it cannot do yet.
-
 Open **More > Shielded Bitcoin** (or search "bitcoin"). The wallet follows the
 app's network selector:
 

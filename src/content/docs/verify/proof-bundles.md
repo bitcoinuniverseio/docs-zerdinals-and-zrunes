@@ -3,10 +3,6 @@ title: Proof bundles
 description: "Download one file per artifact and verify it against your own Zcash node, without trusting this site for any step: raw transaction bytes, anchored to a named checkpoint."
 ---
 
-**Outcome:** you will be able to take one file from an artifact's page and
-prove, against a Zcash node you run yourself, that the artifact is exactly
-what this site says it is.
-
 ## What a proof bundle is
 
 One JSON file per inscription, downloadable from the artifact's page. It

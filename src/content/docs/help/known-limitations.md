@@ -3,7 +3,7 @@ title: Known limitations
 description: "The honest list of what does not work yet and why: wallet signing, ZRunes activation, deliberately unanswered ZRC-20 questions, and permanent shielded terminal states."
 ---
 
-**You will get from this page:** everything the product cannot do today,
+Everything the product cannot do today,
 stated plainly. If a limitation is not on this list and not on
 [the status page](/docs-zerdinals-and-zrunes/start/status/), the product is
 expected to do it; report the gap.

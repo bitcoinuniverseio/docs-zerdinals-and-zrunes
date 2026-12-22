@@ -54,9 +54,6 @@ const ALL_ROUTES = [
   '/start/finding-your-way-around/',
   '/start/safety/',
   '/start/status/',
-  '/start/repair-candidate/',
-  '/start/candidate-2026-10-03/',
-  '/start/grow-candidate-2026-10-24/',
   '/understand/zerdinals/',
   '/understand/zrunes/',
   '/understand/zrc-20/',
@@ -101,7 +98,6 @@ const ALL_ROUTES = [
   '/protocols/creator-collectives/',
   '/help/faq/',
   '/help/known-limitations/',
-  '/help/admin/',
 ]
 
 const routes =

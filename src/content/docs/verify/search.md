@@ -3,10 +3,6 @@ title: Search
 description: "One field on every page classifies what you typed and routes you to the right record without guessing, names any ambiguity it finds, and says when it cannot decide."
 ---
 
-**Outcome:** you will be able to get from any identifier (an address, a
-txid, a ZRune name, an inscription id) to its record in one step, and know
-what the classifier does with ambiguous input.
-
 ## How to search
 
 Press the slash key on any page, use the search field in the header, or

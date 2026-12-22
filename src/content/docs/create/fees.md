@@ -3,10 +3,6 @@ title: Fees and confirmation
 description: "ZIP 317 conventional fees, what each operation costs in logical actions, what confirmation means for each flow, and why a fee stays public even on a shielded transaction."
 ---
 
-**Outcome:** you will be able to predict the fee for any operation before
-the product shows it, and know why the shown fee is a floor rather than an
-estimate.
-
 ## The fee rule
 
 Zcash fees follow ZIP 317, the network's conventional fee rule: **5,000

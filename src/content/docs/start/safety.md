@@ -3,10 +3,6 @@ title: Safety in sixty seconds
 description: "The one way people actually lose inscriptions and ZRunes, the two habits that prevent it, the safety net that fails closed, and why everything here is permanently public."
 ---
 
-**You will get from this page:** the single most common way these assets are
-destroyed, and how to make it impossible for you. Read this before holding or
-moving anything.
-
 :::danger[The one way people lose these]
 An inscription or a ZRune balance is not a separate object beside your coins.
 It is attached to one specific transparent output, and that output holds a

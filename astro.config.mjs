@@ -31,6 +31,14 @@ export default defineConfig({
   site: 'https://zordinals.run',
   base: '/docs-zerdinals-and-zrunes',
   trailingSlash: 'ignore',
+  // Pages that moved to the developer docs. Old links land on the page that
+  // answers the same question for a reader of the site.
+  redirects: {
+    '/start/candidate-2026-10-03': '/docs-zerdinals-and-zrunes/start/status/',
+    '/start/grow-candidate-2026-10-24': '/docs-zerdinals-and-zrunes/start/status/',
+    '/start/repair-candidate': '/docs-zerdinals-and-zrunes/start/status/',
+    '/help/admin': '/docs-zerdinals-and-zrunes/help/',
+  },
   integrations: [
     starlight({
       expressiveCode: { plugins: [codeBlockAccessibility()] },
@@ -75,7 +83,6 @@ export default defineConfig({
             { label: 'What this is', slug: 'start/what-this-is' },
             { label: 'Finding your way around', slug: 'start/finding-your-way-around' },
             { label: 'Safety in sixty seconds', slug: 'start/safety' },
-            { label: 'October 3 candidate', slug: 'start/candidate-2026-10-03' },
             { label: 'Current status', slug: 'start/status' },
           ],
         },
@@ -161,7 +168,6 @@ export default defineConfig({
           items: [
             { label: 'Frequently asked questions', slug: 'help/faq' },
             { label: 'Known limitations', slug: 'help/known-limitations' },
-            { label: 'The admin area', slug: 'help/admin' },
           ],
         },
       ],

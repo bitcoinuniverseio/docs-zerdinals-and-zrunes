@@ -3,9 +3,6 @@ title: Collections
 description: "Four verification levels, one on-chain membership proof carried by a spend, and what the product refuses to invent when a collection cannot prove its own membership."
 ---
 
-**You will get from this page:** how collections work here, what "verified"
-actually proves, and why some collections are labeled unverified forever.
-
 ## Plain language
 
 A collection groups Zordinals under one identity: an artist's series, a
