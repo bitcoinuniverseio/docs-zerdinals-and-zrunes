@@ -3,10 +3,6 @@ title: Signing availability
 description: "What gates each way of creating, why neither waits for the chain to be read, why the connected-wallet path waits on a qualified wallet release, and how you will know the moment each one of them opens."
 ---
 
-**Outcome:** you will know exactly why write flows are gated, what has to be
-true before each path opens, and why the gates exist to protect you rather
-than to slow you down.
-
 ## Two paths, two gates
 
 Creating has two paths, and each is gated on its own facts:

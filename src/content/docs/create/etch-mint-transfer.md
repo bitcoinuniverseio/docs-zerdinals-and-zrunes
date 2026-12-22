@@ -3,9 +3,6 @@ title: Etch, mint, transfer ZRunes
 description: "The three ZRune operations, the limits that shape them, the strict handling of malformed transactions, and what a spend with no transparent successor does to a balance."
 ---
 
-**Outcome:** you will know how a ZRune is created, how minting actually
-counts, and how balances move, including every way a balance can burn.
-
 :::caution[Availability today]
 ZRunes activate on mainnet at block 3,470,000, measured on the service's own
 Zcash node. Etching and minting also need a node level with the network and

@@ -3,9 +3,6 @@ title: Collections
 description: "Four verification levels, one on-chain membership proof carried by a spend, and what the product refuses to invent when a collection cannot prove its own membership."
 ---
 
-**You will get from this page:** how collections work here, what "verified"
-actually proves, and why some collections are labeled unverified forever.
-
 ## Plain language
 
 A collection groups Zordinals under one identity: an artist's series, a
@@ -212,6 +209,20 @@ is presentation data, not proof of membership or ownership.
 IPFS references identify fixed content, but a provider still needs to serve the
 bytes. If metadata or images are unavailable, the preview says **Artwork
 unavailable**; the on-chain item and ownership records remain visible.
+
+A collection page has three tabs:
+
+- **Gallery**: every item with its art.
+- **Community**: how holdings are spread (the top 10 holders, everyone else,
+  and items held privately), how many items each holder has, and the top
+  collectors. It is read from every item the indexer knows, so a large
+  collection takes a moment to count.
+- **Activity**: recent events in plain words (Minted, Moved, Went private,
+  Burned, Didn't count), one row per transaction. A mint that didn't count
+  shows the reason.
+
+When none of a collection's art can be served, the page says so and shows a
+generated stand-in for each item. A stand-in is not the item's art.
 
 ### Shielded NFPT items are not ZRC-721
 

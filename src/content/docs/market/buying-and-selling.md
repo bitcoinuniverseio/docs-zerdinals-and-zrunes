@@ -3,10 +3,6 @@ title: Buying and selling
 description: "How the market works, what a listing really is, what settles a sale in one transaction, what cancelling does and does not do, and exactly what is and is not live today."
 ---
 
-**Outcome:** you will know what a listing on this market actually is, why a
-purchase cannot half-happen, what cancelling does and does not do, and what
-the product will and will not let you do today.
-
 ## What a listing is
 
 A listing is one signature by the seller. It binds the output carrying the

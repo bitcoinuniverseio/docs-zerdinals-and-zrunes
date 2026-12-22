@@ -3,9 +3,6 @@ title: The Web Wallet
 description: A wallet built into the site with no extension to install. Its keys are created in your browser and kept there, encrypted; it shows its address and balance and asks you to review supported transactions before signing.
 ---
 
-**Outcome:** you will know what the Web Wallet is, what it holds, what it
-can and cannot do, and how to keep it safe.
-
 ## What it is
 
 Open **Connect a wallet**. On desktop browsers, Noir Wallet is offered for

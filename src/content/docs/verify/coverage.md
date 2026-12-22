@@ -3,10 +3,6 @@ title: What an empty result means
 description: "The four situations behind an empty page, why the product never blurs them together, why creating does not wait for the chain to be read, and how each output is checked before it is spent."
 ---
 
-**Outcome:** you will be able to read any empty page or missing record
-correctly, and you will know why minting and inscribing keep working while
-the record is still incomplete.
-
 ## Why this needs a page
 
 The indexer reads the Zcash chain from the beginning before it can list

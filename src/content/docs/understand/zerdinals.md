@@ -3,9 +3,6 @@ title: Zordinals
 description: "What a Zordinal inscription is, what its number means, which facts about it you can rely on, and what to know before you inscribe anything that will be public forever."
 ---
 
-**You will get from this page:** what a Zordinal is, what is actually
-guaranteed about one, and the boundaries to know before you hold or make one.
-
 ## Plain language
 
 Zordinals are digital artifacts inscribed through Zcash transparent

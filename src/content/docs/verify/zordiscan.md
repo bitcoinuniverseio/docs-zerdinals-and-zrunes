@@ -3,9 +3,6 @@ title: Scan
 description: "The first-party explorer, its three views on every record, what you can inspect on each of them, and the honesty rules it never breaks when a record is incomplete."
 ---
 
-**Outcome:** you will know how to inspect any block, transaction, address,
-or protocol object, and how to read the same record at three depths.
-
 ## What Scan is
 
 Scan is the explorer inside the product, at `/scan`. It was called ZordiScan

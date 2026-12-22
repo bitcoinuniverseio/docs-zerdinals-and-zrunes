@@ -3,10 +3,6 @@ title: "Creator Launches and Public Launchpad"
 description: "Launch a Zordinal collection in three stages, see exactly what a mint costs, and read what a Verified collection proves on Zcash."
 ---
 
-**You will get from this page:** how a creator launches a Zordinal
-collection, what a collector pays and receives, what each collection label
-proves, and what happens when something is not delivered.
-
 :::caution[Availability today]
 This page describes the launch studio with its 18% terms, native verified
 collections, phase access, token campaigns and storefront sales. The

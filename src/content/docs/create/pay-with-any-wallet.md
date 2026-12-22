@@ -3,10 +3,6 @@ title: Pay with any wallet
 description: Create an inscription, batch, etch or mint with an exact ZEC payment, from Noir Wallet in one click or from any wallet or exchange by QR code.
 ---
 
-**Outcome:** you will know exactly how a payment-funded order works, what
-you are trusting and for how long, and what happens to every zatoshi you
-send, including the ones you did not need to.
-
 ## The whole flow, in one paragraph
 
 You configure the operation, paste the address that should receive the
