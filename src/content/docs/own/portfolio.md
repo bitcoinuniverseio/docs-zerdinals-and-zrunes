@@ -14,6 +14,18 @@ is free and anonymous.
 This is also the pre-flight check before spending from an address:
 [Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/).
 
+## Your portfolio
+
+[Portfolio](https://zordinals.run/portfolio) opens with your NFTs as pictures
+and a count of everything else the address holds. Select a picture to open
+that item, or the **NFTs** tab to see them all.
+
+**Where each one is held**, at the end of the NFTs tab, lists the coin that
+carries each NFT. Sending that coin in another wallet sends the NFT with it.
+
+You do not need a wallet to look. Paste any address under **Watch another
+address**.
+
 ## Block numbers (ZkMap districts)
 
 A ZkMap district is the winning inscription of a block number, so it is held

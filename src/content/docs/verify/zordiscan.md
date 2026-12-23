@@ -1,6 +1,6 @@
 ---
 title: Scan
-description: "The first-party explorer, its three views on every record, what you can inspect on each of them, and the honesty rules it never breaks when a record is incomplete."
+description: "The first-party explorer: what each page shows, where the proof is, and the honesty rules it never breaks when a record is incomplete."
 ---
 
 ## What Scan is
@@ -14,29 +14,21 @@ indexer run by the same team, with no third-party chain service anywhere, not
 even as a fallback. That is not a convenience claim; it is what makes every figure
 on the site checkable against the chain itself.
 
-## Three views on every detail page
+## How a page is laid out
 
-1. **Friendly:** the human reading. What this artifact is, who owns it,
-   what happened and when.
-2. **Protocol:** the protocol-level facts. Envelope fields, commitments,
-   edicts, families, states, and events, decoded and labeled.
-3. **Raw:** the underlying data, unedited. Raw data stays available
-   everywhere.
+Every page starts with what a person wants to know: what this is, who holds
+it, what happened and when. The proof is on the same page, under **Details**
+and **Raw data**, so you can read a record and check it without leaving.
 
-Friendly explanation and raw proof coexist on the same page, so you never
-have to choose between understanding a record and verifying it.
-
-## What you can inspect
-
-- **Blocks:** by height or hash, with the transactions and protocol events
-  they contain.
-- **Transactions:** inputs, outputs, and every protocol meaning the
-  parsers found in them.
-- **Addresses:** inscriptions, ZRune balances, ZRC-20 balances (available
-  and committed), collections, and activity, each against the output
-  carrying it.
-- **Artifacts, tokens, ZRunes, collections:** the full record with
-  provenance, and the transaction behind every step.
+- **Address:** its public ZEC, then what it holds, in tabs for Zordinals,
+  Tokens, NFTs and ZRunes. Below that are its transactions, newest first,
+  each marked Sent or Received with the amount and the date.
+- **Transaction:** a diagram of who paid whom, the fee and the block. Then
+  the inscriptions it carries, and every input and output.
+- **Block:** the inscriptions and transactions in it, with links to the
+  blocks before and after.
+- **Zordinal, token, ZRune or collection:** the full record, and the
+  transaction behind each step.
 
 ## Finding artifacts among the bookkeeping
 
