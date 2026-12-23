@@ -48,6 +48,21 @@ created in an unread block is indistinguishable from one that never carried
 anything. A wallet that consults the verdict cannot be told an unknown output
 is safe.
 
+## Check a name before you trust it
+
+A fake can use a letter from another alphabet, or a 0 in place of an O, to
+look the same as the real name. Paste the name on the
+[Safety page](https://zordinals.run/safety). It shows the name letter by
+letter and marks the ones that are not what they seem.
+
+A clean result is a hint, not proof. Someone can still copy a picture or a
+description without copying the name.
+
+You can also report a collection, token, name or order there. Keep the
+receipt you get: it is the only way to follow your report, and it cannot be
+recovered. After a review, what you reported, the reason and the decision
+become public. What you wrote does not.
+
 ## Looking at something somebody else wrote
 
 An inscription is written by whoever paid the fee. Most of it is an image or
