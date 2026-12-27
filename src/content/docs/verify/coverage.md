@@ -58,7 +58,7 @@ runs (item 5) have not happened yet.
    checkable statement that nothing of that kind exists.
 3. **Indexer unreachable.** The service could not be reached, so nothing
    can be said either way. Nothing is hidden or lost.
-   [The outage model](/docs-zerdinals-and-zrunes/own/recovery/).
+   [When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/).
 4. **Data is stale.** The last known values are still shown, labeled, with
    the time they were last confirmed.
 
@@ -157,7 +157,7 @@ output, not a wait for the whole chain:
 
 An output that cannot be proven either way is **unchecked**, never clear, and
 is left untouched. An output the record lists an asset on is never spent as
-a fee. [Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/).
+a fee. [Keep your items safe when you spend](/docs-zerdinals-and-zrunes/own/protect/).
 
 ### If your payment waits for proof
 
@@ -208,4 +208,4 @@ separately.
 
 - [Scan](/docs-zerdinals-and-zrunes/verify/zordiscan/)
 - [Signing availability](/docs-zerdinals-and-zrunes/create/signing-availability/)
-- [Interruptions and recovery](/docs-zerdinals-and-zrunes/own/recovery/)
+- [When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/)
