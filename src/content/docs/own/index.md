@@ -9,5 +9,5 @@ Keep your Zordinals, ZRunes, and recovery records safe across devices and wallet
 - [The Web Wallet](/docs-zerdinals-and-zrunes/own/web-wallet/)
 - [The Shielded Bitcoin wallet](/docs-zerdinals-and-zrunes/own/shielded-bitcoin/)
 - [Send a Zordinal](/docs-zerdinals-and-zrunes/own/send-a-zerdinal/)
-- [Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/)
-- [Interruptions and recovery](/docs-zerdinals-and-zrunes/own/recovery/)
+- [Keep your items safe when you spend](/docs-zerdinals-and-zrunes/own/protect/)
+- [When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/)

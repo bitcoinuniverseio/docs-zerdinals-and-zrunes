@@ -1,91 +1,43 @@
 ---
-title: Interruptions and recovery
-description: "One coherent model for outages, stale data, chain reorganizations, and resuming interrupted orders, plus how to verify the record for yourself after any interruption."
+title: When something was interrupted
+description: "Closed the tab, lost the connection, or the site shows old numbers? What you own is safe. Here is how to pick up where you stopped."
 ---
 
-## The first thing to know
+:::tip[What you own is safe]
+It is written in Zcash blocks, not on this site. If the site is down, you only cannot see it for a while.
+:::
 
-Nothing recorded on the chain is affected by any outage of this product.
-Your artifacts, balances, and transactions live in Zcash blocks; the
-indexer only reads them. An outage delays what the product can show you and
-changes nothing about what you own.
+## Your order stopped halfway
 
-## When the site cannot reach the indexer
+Open the link of your order. It shows what is done and what comes next. No link? Open **Inscribe** on the same device and
+look under **Resume a stored order**.
 
-The page tells you once, keeps what it can still show, and fixes itself
-when the service comes back:
+| What happened | What to do |
+| --- | --- |
+| You said no to the first signature | Nothing was sent. Start again whenever you like. |
+| You said no to the second one, or closed the tab | The first step is done and waits for you. Open the order and go on. |
+| You paid, but the page does not move | Do not pay again. Wait, then open the same order. |
+| The amount you paid was wrong | Open the order. It shows the difference. |
 
-- One notice at the top says what is unavailable and what is not; each
-  affected section is marked with one line rather than repeating the
-  explanation.
-- Anything already on screen stays on screen, labeled as last known.
-- The page retries on its own, less often the longer an outage lasts so it
-  does not add load to a struggling service, and fills itself back in when
-  the indexer answers. You do not have to reload. The notice carries a
-  **Retry now** button if you would rather not wait.
-- While the site cannot confirm current chain data, creating, etching,
-  minting, and transferring stay unavailable rather than proceeding on
-  stale information.
+:::caution[Never pay the same order twice]
+A page that does not answer does not mean that your payment failed. Search the transaction ID in **Scan** first.
+:::
 
-## When data is stale
+## The site shows old numbers
 
-Status information (node height, indexer height, lag, mempool state) is
-always shown honestly. Stale data is labeled STALE with the time it was
-last confirmed, and last-known values stay visible rather than vanishing.
+What you see stays there, marked as last known. The page tries again on its own. If you do not want to wait, press
+**Retry now**.
 
-## When the chain reorganizes
+You may not be able to create or send during that time. That protects you from acting on old numbers.
 
-The indexer journals every event with its block height and hash. When the
-chain reorganizes, everything recomputes deterministically from the
-surviving chain: inscriptions in orphaned blocks revert to pending or
-disappear exactly as chain state dictates, and sequence numbers and
-ownership are recalculated. A reorganization deeper than the supported
-automatic bound stops the indexer for operator repair rather than serving
-wrong data.
+## A new item changed its number or disappeared
 
-This is why sequence numbers are stable only after confirmation depth, and
-why fresh inscriptions display their provisional nature.
+Sometimes Zcash replaces its newest blocks. Then very fresh items can get another number, or wait again. After a few
+more blocks this hardly ever happens.
 
-## Resuming interrupted orders
+## See for yourself
 
-Inscribe orders and batches persist in your browser on this device:
+1. Search your address or transaction ID in **Scan**.
+2. Look at the [status page](/docs-zerdinals-and-zrunes/start/status/) to see how far we have read.
 
-- **Declined commit:** nothing was signed or broadcast; the order is
-  cancelled cleanly.
-- **Declined or interrupted reveal:** the commit is already on chain; the
-  order stays open and resumable from its timeline.
-- **Closed tab:** reopen Inscribe; prepared orders and batches are still
-  there.
-
-Each order's timeline shows real chain states, so on resume you see exactly
-where it stopped and what the next approval is.
-
-## How to verify after any interruption
-
-1. Check [the status page](/docs-zerdinals-and-zrunes/start/status/) for
-   the last recorded coverage and freshness, or the order's own page for
-   where it stands now.
-2. Search the relevant txid or address in Scan; the chain record is
-   the authority, and it was never at risk.
-
-## Related
-
-- [What an empty result means](/docs-zerdinals-and-zrunes/verify/coverage/)
-- [Inscribe a Zordinal](/docs-zerdinals-and-zrunes/create/inscribe/)
-
-## Recovery list: candidate update
-
-This update awaits release qualification. Saved orders and creation-page
-resume lists show readable states and the next action. In the candidate,
-creation, draft editing and recovery stay accessible during read failures.
-Submission depends on the checks required by that operation. Unknown
-availability or funding safety is never treated as permission to spend.
-Open the original order to review, sign, pay or inspect a payment
-difference. Opening a list never pays or retries an order.
-
-A delayed update keeps the last verified state with a brief stale marker.
-The original recovery link remains the route back to that order. Do not
-create or pay a replacement invoice because a status read timed out.
-
-Portfolio sections load when selected. A partial listing lookup keeps unread
-listings unknown; it does not mark them unlisted.
+An empty list can also mean that we have not read everything yet. [What an empty result means](/docs-zerdinals-and-zrunes/verify/coverage/)

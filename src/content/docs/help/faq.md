@@ -28,7 +28,7 @@ addresses, and never spend from those keys with a wallet that is not
 inscription-aware. The full routine, including the per-output verdict that
 fails closed, is in
 [Safety in sixty seconds](/docs-zerdinals-and-zrunes/start/safety/) and
-[Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/).
+[Keep your items safe when you spend](/docs-zerdinals-and-zrunes/own/protect/).
 
 ## Can one output hold more than one inscription?
 
@@ -71,7 +71,7 @@ The page tells you once, keeps what it can still show labeled as last
 known, retries on its own with increasing patience, and fills itself back
 in when the service answers. Nothing on chain is affected; an outage delays
 what can be shown and changes nothing about what you own.
-[Interruptions and recovery](/docs-zerdinals-and-zrunes/own/recovery/).
+[When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/).
 
 ## What happens in a chain reorganization?
 

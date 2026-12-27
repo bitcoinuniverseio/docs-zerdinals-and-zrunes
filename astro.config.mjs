@@ -38,6 +38,7 @@ export default defineConfig({
     '/start/grow-candidate-2026-10-24': '/docs-zerdinals-and-zrunes/start/status/',
     '/start/repair-candidate': '/docs-zerdinals-and-zrunes/start/status/',
     '/help/admin': '/docs-zerdinals-and-zrunes/help/',
+    '/own/chrome-extension': '/docs-zerdinals-and-zrunes/own/web-wallet/',
   },
   integrations: [
     starlight({
@@ -123,8 +124,8 @@ export default defineConfig({
             { label: 'The Web Wallet', slug: 'own/web-wallet' },
             { label: 'The Shielded Bitcoin wallet', slug: 'own/shielded-bitcoin' },
             { label: 'Send a Zordinal', slug: 'own/send-a-zerdinal' },
-            { label: 'Protect asset-bearing outputs', slug: 'own/protect' },
-            { label: 'Interruptions and recovery', slug: 'own/recovery' },
+            { label: 'Keep your items safe when you spend', slug: 'own/protect' },
+            { label: 'When something was interrupted', slug: 'own/recovery' },
           ],
         },
         {

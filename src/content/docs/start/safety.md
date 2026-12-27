@@ -73,5 +73,5 @@ artifact activity.
 ## Related
 
 - [Ownership lives on outputs](/docs-zerdinals-and-zrunes/understand/ownership-and-outputs/)
-- [Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/)
+- [Keep your items safe when you spend](/docs-zerdinals-and-zrunes/own/protect/)
 - [Transparent and shielded](/docs-zerdinals-and-zrunes/understand/transparent-and-shielded/)
