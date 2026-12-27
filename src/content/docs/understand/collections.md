@@ -50,7 +50,7 @@ creator's keys.
 A creator can also delegate the parent to a dedicated launch key, so that a
 launch mints members while the creator is offline. That key then holds the
 parent, under the limits described in
-[Creator Launches](/docs-zerdinals-and-zrunes/protocols/creator-launches/#how-a-verified-collection-mints).
+[Creator Launches](/docs-zerdinals-and-zrunes/protocols/launch-rules/#how-a-verified-collection-mints).
 
 ## What the product refuses to invent
 

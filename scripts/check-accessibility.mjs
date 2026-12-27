@@ -89,6 +89,7 @@ const ALL_ROUTES = [
   '/protocols/zmarket-orders-v1/',
   '/protocols/zmarket-orders-v2/',
   '/protocols/creator-launches/',
+  '/protocols/launch-rules/',
   '/protocols/shielded-metaprotocols/',
   '/protocols/shielded-bitcoin/',
   '/protocols/names-and-registries/',
