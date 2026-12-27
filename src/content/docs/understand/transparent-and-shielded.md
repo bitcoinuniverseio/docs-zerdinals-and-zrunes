@@ -166,7 +166,7 @@ No. What you own, buy and sell here is public forever. For private payments, use
 | The network fee | Yes, always |
 
 - For a shielded address the site says that it cannot be read. That does not mean it is empty.
-- While the site is still reading new blocks, an empty result means "not found yet". [More](/docs-zerdinals-and-zrunes/verify/coverage/)
+- While the site is still reading new blocks, an empty result means "not found yet". See [what an empty result means](/docs-zerdinals-and-zrunes/verify/coverage/).
 
 ## For developers
 
