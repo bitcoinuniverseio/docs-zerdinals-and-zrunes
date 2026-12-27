@@ -41,7 +41,7 @@ also search your address in [Scan](https://zordinals.run/scan).
 | You closed the page after paying | Nothing. It finishes without you. Open your saved link to look. |
 | You lost the link | Open Inscribe on the same device. It is under **Resume a stored order**. |
 | You are not sure whether you paid | Look in your wallet first. Do not pay twice. |
-| You sent too little | Send the missing part to the same address. |
+| You sent too little | Open your order. Send exactly the amount it still asks for, to the same address. |
 | The payment button is off | The line beside it says why. Your draft stays. |
 
 More help: [When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/)
