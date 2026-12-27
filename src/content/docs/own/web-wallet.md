@@ -27,7 +27,7 @@ Already have a wallet? Choose **Import Web Wallet** and enter its 12 to 24 words
 | Create, mint or send ZRunes | Works the same way. |
 | Buy or sell on the market | You see the item, the price and all fees before you agree. |
 | See your balance | No password needed. |
-| Send plain ZEC | Not possible here. Use another wallet with the same words. |
+| Send plain ZEC | Not possible here yet. Another wallet with the same words can, but it [may spend your items too](/docs-zerdinals-and-zrunes/own/protect/). |
 
 Not everything works on every network yet. If something is not ready, the site says so and lets you sign nothing. A
 wrong password signs nothing either.

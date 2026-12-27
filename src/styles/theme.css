@@ -257,6 +257,11 @@ h1[data-page-title],
 .starlight-aside {
   border-inline-start-width: 2px;
 }
+/* A long title wraps. The icon keeps its size and stays beside the first line. */
+.starlight-aside__icon {
+  flex-shrink: 0;
+}
+
 .starlight-aside__title {
   letter-spacing: 0.13em;
   text-transform: uppercase;
