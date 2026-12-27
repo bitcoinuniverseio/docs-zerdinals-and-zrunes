@@ -31,62 +31,14 @@ be transparent.
 
 Sending the ZEC back to a transparent address does not undo it.
 
-<figure class="zz-figure">
-<svg viewBox="0 0 480 356" role="img" aria-labelledby="figure-outcomes-title" aria-describedby="figure-outcomes-desc" xmlns="http://www.w3.org/2000/svg">
-  <title id="figure-outcomes-title">What happens to an item when you spend the coin that carries it</title>
-  <desc id="figure-outcomes-desc">You spend the coin that carries the item. Does any of it go to a transparent address? If yes, the item moves there. If no: does any of it go to a shielded address? If yes, the item is shielded and nobody can track it. If no, it is burned and gone.</desc>
-  <rect x="12" y="8" width="456" height="44" fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" />
-  <text x="30" y="36" font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">You spend the coin with the item</text>
-  <g stroke="var(--zz-diagram-rule)" stroke-width="1.5" fill="none">
-    <path d="M146 52 V74" />
-    <path d="M140 66 L146 75 L152 66" />
-  </g>
-
-  <rect x="12" y="78" width="268" height="70" fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" />
-  <g font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">
-    <text x="30" y="108">Does any of it go to a</text>
-    <text x="30" y="130">transparent address?</text>
-  </g>
-  <g stroke="var(--zz-diagram-move)" stroke-width="1.5" fill="none">
-    <path d="M280 113 H296" />
-    <path d="M289 107 L298 113 L289 119" />
-  </g>
-  <text x="290" y="72" text-anchor="middle" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">yes</text>
-  <rect x="300" y="78" width="168" height="70" fill="none" stroke="var(--zz-diagram-move)" />
-  <text x="316" y="108" font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">It moves</text>
-  <text x="316" y="130" font-family="inherit" font-size="15" fill="var(--zz-diagram-muted)">to that address</text>
-
-  <g stroke="var(--zz-diagram-rule)" stroke-width="1.5" fill="none">
-    <path d="M146 148 V174" />
-    <path d="M140 166 L146 175 L152 166" />
-  </g>
-  <text x="156" y="167" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">no</text>
-
-  <rect x="12" y="178" width="268" height="70" fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" />
-  <g font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">
-    <text x="30" y="208">Does any of it go to a</text>
-    <text x="30" y="230">shielded address?</text>
-  </g>
-  <g stroke="var(--zz-diagram-shielded)" stroke-width="1.5" fill="none">
-    <path d="M280 213 H296" />
-    <path d="M289 207 L298 213 L289 219" />
-  </g>
-  <text x="290" y="172" text-anchor="middle" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">yes</text>
-  <rect x="300" y="178" width="168" height="70" fill="none" stroke="var(--zz-diagram-shielded)" />
-  <text x="316" y="208" font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">Shielded,</text>
-  <text x="316" y="230" font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">untrackable</text>
-
-  <g stroke="var(--zz-diagram-burn)" stroke-width="1.5" fill="none">
-    <path d="M146 248 V313 H296" />
-    <path d="M289 307 L298 313 L289 319" />
-  </g>
-  <text x="156" y="267" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">no</text>
-  <rect x="300" y="278" width="168" height="70" fill="none" stroke="var(--zz-diagram-burn)" />
-  <text x="316" y="308" font-family="inherit" font-size="17" fill="var(--zz-diagram-ink)">Burned</text>
-  <text x="316" y="330" font-family="inherit" font-size="15" fill="var(--zz-diagram-muted)">it is gone</text>
-
-</svg>
-<figcaption>With several transparent addresses, the item goes to the first one.</figcaption>
+<figure class="zz-block">
+  <p class="zz-split-head">You spend the coin with the item. Where does it go?</p>
+  <ul class="zz-ends">
+    <li class="zz-new"><span>To a transparent address</span><strong>It moves there</strong></li>
+    <li class="zz-kept"><span>Only to a shielded address</span><strong>Shielded, untrackable</strong></li>
+    <li class="zz-gone"><span>To neither</span><strong>Burned, it is gone</strong></li>
+  </ul>
+  <figcaption>With several transparent addresses, the item goes to the first one.</figcaption>
 </figure>
 
 It happens often. On 30 August 2026, 15,388 of 112,814 inscriptions had ended this way, about one in seven.
