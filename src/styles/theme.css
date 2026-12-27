@@ -220,6 +220,20 @@ h1[data-page-title],
 /* Figures: diagrams are inline SVG so they inherit the page palette and the
    reader's own font. They scale with the column rather than scrolling
    sideways, and the cap keeps the type from ballooning on a wide screen. */
+.sl-markdown-content .zz-screens {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 17rem));
+}
+
+.sl-markdown-content .zz-screens img {
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 1.25rem;
+  height: auto;
+  margin: 0;
+  width: 100%;
+}
+
 .sl-markdown-content .zz-figure {
   margin: 1.75rem 0;
   max-width: 34rem;

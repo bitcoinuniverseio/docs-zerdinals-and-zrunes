@@ -102,6 +102,7 @@ export default defineConfig({
           items: [
             { label: 'Pay with any wallet', slug: 'create/pay-with-any-wallet' },
             { label: 'Inscribe a Zordinal', slug: 'create/inscribe' },
+            { label: 'Get a block number', slug: 'create/block-number' },
             { label: 'Create tokens and collections', slug: 'create/tokens-and-collections' },
             { label: 'Etch, mint, transfer ZRunes', slug: 'create/etch-mint-transfer' },
             { label: 'Fees and confirmation', slug: 'create/fees' },
