@@ -19,43 +19,19 @@ For creators and developers who want the details. The short way is [Launch a col
 The collection has a parent, one Zordinal that stands for it. Each new item spends the parent and gives it straight back
 in the same transaction. That is the proof.
 
-<figure class="zz-figure">
-<svg viewBox="0 0 480 214" role="img" aria-labelledby="figure-parent-title" aria-describedby="figure-parent-desc" xmlns="http://www.w3.org/2000/svg">
-  <title id="figure-parent-title">How one item of a Verified collection is made</title>
-  <desc id="figure-parent-desc">One transaction. In go the mint, paid by the buyer, and the parent, held by our signer. Out come the new item for the buyer and the parent, unchanged.</desc>
-  <g fill="var(--zz-diagram-muted)" font-family="inherit" font-size="13" letter-spacing="1.3">
-    <text x="12" y="20">GOES IN</text>
-    <text x="282" y="20">COMES OUT</text>
-  </g>
-  <rect x="190" y="32" width="100" height="172" fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" />
-  <text x="240" y="112" text-anchor="middle" font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">One</text>
-  <text x="240" y="132" text-anchor="middle" font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">transaction</text>
-  <g fill="none" stroke-width="1">
-    <rect x="12" y="44" width="160" height="58" stroke="var(--zz-diagram-rule)" />
-    <rect x="12" y="134" width="160" height="58" stroke="var(--zz-diagram-shielded)" />
-    <rect x="308" y="44" width="160" height="58" stroke="var(--zz-diagram-move)" />
-    <rect x="308" y="134" width="160" height="58" stroke="var(--zz-diagram-shielded)" />
-  </g>
-  <g font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">
-    <text x="24" y="68">The mint</text>
-    <text x="24" y="158">The parent</text>
-    <text x="320" y="68">The new item</text>
-    <text x="320" y="158">The parent again</text>
-  </g>
-  <g font-family="inherit" font-size="13" fill="var(--zz-diagram-muted)">
-    <text x="24" y="88">paid by the buyer</text>
-    <text x="24" y="178">held by our signer</text>
-    <text x="320" y="88">for the buyer</text>
-    <text x="320" y="178">unchanged</text>
-  </g>
-  <g stroke="var(--zz-diagram-rule)" stroke-width="1.5" fill="none">
-    <path d="M172 73 H188" />
-    <path d="M172 163 H188" />
-    <path d="M290 73 H306" />
-    <path d="M290 163 H306" />
-  </g>
-</svg>
-<figcaption>The parent goes in and comes straight back out. The item is created next to it.</figcaption>
+<figure class="zz-block">
+  <div class="zz-flow">
+    <ul aria-label="Goes in">
+      <li><strong>The mint</strong><span>paid by the buyer</span></li>
+      <li class="zz-kept"><strong>The parent</strong><span>held by our signer</span></li>
+    </ul>
+    <p>One transaction</p>
+    <ul aria-label="Comes out">
+      <li class="zz-new"><strong>The new item</strong><span>for the buyer</span></li>
+      <li class="zz-kept"><strong>The parent again</strong><span>unchanged</span></li>
+    </ul>
+  </div>
+  <figcaption>The parent goes in and comes straight back out. The item is created next to it.</figcaption>
 </figure>
 
 **While your collection mints, our signer holds the parent.** Otherwise nothing could mint while you are offline. Tick
