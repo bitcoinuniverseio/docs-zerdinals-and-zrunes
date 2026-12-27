@@ -80,7 +80,7 @@ zatoshis to the platform and 170,000 zatoshis to the creator. The 18% terms
 were accepted on public Zcash Testnet on 24 September 2026; the
 [status page](/docs-zerdinals-and-zrunes/start/status/) shows what is
 available on each network today. The whole launch journey is described in
-[Creator Launches and Public Launchpad](/docs-zerdinals-and-zrunes/protocols/creator-launches/).
+[Launch a collection](/docs-zerdinals-and-zrunes/protocols/creator-launches/).
 
 ## Confirmation
 

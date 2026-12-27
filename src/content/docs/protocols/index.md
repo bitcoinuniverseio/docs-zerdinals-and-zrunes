@@ -12,7 +12,7 @@ Reference specifications for every protocol surface on Zordinals.
 - [The ordinality decision](/docs-zerdinals-and-zrunes/protocols/ordinality/)
 - [ZMarket Orders v1 specification](/docs-zerdinals-and-zrunes/protocols/zmarket-orders-v1/)
 - [ZMarket Orders v2 specification](/docs-zerdinals-and-zrunes/protocols/zmarket-orders-v2/)
-- [Creator Launches and Public Launchpad](/docs-zerdinals-and-zrunes/protocols/creator-launches/)
+- [Launch rules](/docs-zerdinals-and-zrunes/protocols/launch-rules/)
 - [Shielded Metaprotocols](/docs-zerdinals-and-zrunes/protocols/shielded-metaprotocols/)
 - [Shielded Bitcoin (universe-sb-v1)](/docs-zerdinals-and-zrunes/protocols/shielded-bitcoin/)
 - [Names and Dual-Registry Architecture](/docs-zerdinals-and-zrunes/protocols/names-and-registries/)
