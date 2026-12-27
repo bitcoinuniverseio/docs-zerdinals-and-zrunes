@@ -62,6 +62,7 @@ const ALL_ROUTES = [
   '/understand/transparent-and-shielded/',
   '/create/pay-with-any-wallet/',
   '/create/inscribe/',
+  '/create/block-number/',
   '/create/tokens-and-collections/',
   '/create/etch-mint-transfer/',
   '/create/fees/',
