@@ -20,15 +20,15 @@ The collection has a parent, one Zordinal that stands for it. Each new item spen
 in the same transaction. That is the proof.
 
 <figure class="zz-figure">
-<svg viewBox="0 0 480 262" role="img" aria-labelledby="figure-parent-title" aria-describedby="figure-parent-desc" xmlns="http://www.w3.org/2000/svg">
-  <title id="figure-parent-title">One item's genesis transaction in a Verified collection</title>
-  <desc id="figure-parent-desc">A transaction with two inputs and two outputs. Input 0 is the item's commit. Input 1 is the collection parent, held by the parent key. Output 0 carries the new item towards the buyer. Output 1 returns the collection parent to the same parent key with the same value. A note says the membership receipt checks exactly this shape.</desc>
+<svg viewBox="0 0 480 214" role="img" aria-labelledby="figure-parent-title" aria-describedby="figure-parent-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="figure-parent-title">How one item of a Verified collection is made</title>
+  <desc id="figure-parent-desc">One transaction. In go the mint, paid by the buyer, and the parent, held by our signer. Out come the new item for the buyer and the parent, unchanged.</desc>
   <g fill="var(--zz-diagram-muted)" font-family="inherit" font-size="13" letter-spacing="1.3">
-    <text x="12" y="20">INPUTS</text>
-    <text x="282" y="20">OUTPUTS</text>
+    <text x="12" y="20">GOES IN</text>
+    <text x="282" y="20">COMES OUT</text>
   </g>
   <rect x="190" y="32" width="100" height="172" fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" />
-  <text x="240" y="112" text-anchor="middle" font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">Genesis</text>
+  <text x="240" y="112" text-anchor="middle" font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">One</text>
   <text x="240" y="132" text-anchor="middle" font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">transaction</text>
   <g fill="none" stroke-width="1">
     <rect x="12" y="44" width="160" height="58" stroke="var(--zz-diagram-rule)" />
@@ -37,16 +37,16 @@ in the same transaction. That is the proof.
     <rect x="308" y="134" width="160" height="58" stroke="var(--zz-diagram-shielded)" />
   </g>
   <g font-family="inherit" font-size="15" fill="var(--zz-diagram-ink)">
-    <text x="24" y="68">0 · Item commit</text>
-    <text x="24" y="158">1 · The parent</text>
-    <text x="320" y="68">0 · The new item</text>
-    <text x="320" y="158">1 · Parent back</text>
+    <text x="24" y="68">The mint</text>
+    <text x="24" y="158">The parent</text>
+    <text x="320" y="68">The new item</text>
+    <text x="320" y="158">The parent again</text>
   </g>
   <g font-family="inherit" font-size="13" fill="var(--zz-diagram-muted)">
-    <text x="24" y="88">paid by your mint</text>
-    <text x="24" y="178">held by the parent key</text>
-    <text x="320" y="88">towards the buyer</text>
-    <text x="320" y="178">same key, same value</text>
+    <text x="24" y="88">paid by the buyer</text>
+    <text x="24" y="178">held by our signer</text>
+    <text x="320" y="88">for the buyer</text>
+    <text x="320" y="178">unchanged</text>
   </g>
   <g stroke="var(--zz-diagram-rule)" stroke-width="1.5" fill="none">
     <path d="M172 73 H188" />
@@ -54,7 +54,6 @@ in the same transaction. That is the proof.
     <path d="M290 73 H306" />
     <path d="M290 163 H306" />
   </g>
-  <text x="12" y="236" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">The indexer's membership receipt checks exactly this shape.</text>
 </svg>
 <figcaption>The parent goes in and comes straight back out. The item is created next to it.</figcaption>
 </figure>
@@ -88,7 +87,7 @@ launch it is fixed.
 
 A ZRC-20 balance cannot be used.
 
-**Signed code.** Your wallet signs a code that starts with `zlac1.`. It works once, or up to a number you set, and you
+**Signed code.** Your wallet signs a code, which begins with `zlac1`. It works once, or up to a number you set, and you
 can tie it to one address. If a buyer does not pay, the code can be used again. A new revision needs new codes.
 
 You add holder and code phases on the phases page of your project before it is sealed.

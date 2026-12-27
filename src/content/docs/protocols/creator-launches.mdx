@@ -3,10 +3,12 @@ title: "Launch a collection"
 description: "Sell your art on Zcash in three steps: design it, set the price, launch. What you earn, what buyers see, and what happens if something fails."
 ---
 
+import { LinkButton } from '@astrojs/starlight/components';
+
 Upload your art, set a price in ZEC, share the link. Launching is free. Each piece is written to Zcash when somebody
 buys it.
 
-[Open Launch](https://zordinals.run/launch)
+<LinkButton href="https://zordinals.run/launch">Open Launch</LinkButton>
 
 :::note[This is new]
 Launches on Zcash mainnet have only just opened. Start with a small collection.
@@ -16,12 +18,12 @@ Launches on Zcash mainnet have only just opened. Start with a small collection.
 
 <figure class="zz-figure">
 <svg viewBox="0 0 480 204" role="img" aria-labelledby="figure-stages-title" aria-describedby="figure-stages-desc" xmlns="http://www.w3.org/2000/svg">
-  <title id="figure-stages-title">The three stages of the launch studio</title>
-  <desc id="figure-stages-desc">Three panels in a row joined by arrows. Stage 1, Design: a collection or an edition, from files or layers. Stage 2, Mint settings: price, supply and sale window, allowlist and payouts. Stage 3, Preview and launch: live checks, the fee and your proceeds, then seal and publish. A note underneath says drafts save as you go and launching makes no transaction.</desc>
+  <title id="figure-stages-title">The three steps to a launch</title>
+  <desc id="figure-stages-desc">Three panels joined by arrows. Step 1, Design: a collection or an edition, from files or layers. Step 2, Mint settings: price, supply, start and end, allowlist and payouts. Step 3, Preview and launch: see it first, what you earn, go live. Drafts are saved as you go and launching costs nothing.</desc>
   <g fill="var(--zz-diagram-muted)" font-family="inherit" font-size="13" letter-spacing="1.3">
-    <text x="12" y="20">STAGE 1</text>
-    <text x="174" y="20">STAGE 2</text>
-    <text x="336" y="20">STAGE 3</text>
+    <text x="12" y="20">STEP 1</text>
+    <text x="174" y="20">STEP 2</text>
+    <text x="336" y="20">STEP 3</text>
   </g>
   <g fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" stroke-width="1">
     <rect x="12" y="32" width="132" height="132" />
@@ -42,12 +44,12 @@ Launches on Zcash mainnet have only just opened. Start with a small collection.
     <text x="26" y="116">or edition</text>
     <text x="26" y="136">Files or layers</text>
     <text x="188" y="96">Price, supply</text>
-    <text x="188" y="116">Sale window</text>
+    <text x="188" y="116">Start and end</text>
     <text x="188" y="136">Allowlist</text>
     <text x="188" y="156">Payouts</text>
-    <text x="350" y="112">Live checks</text>
-    <text x="350" y="132">Fee, proceeds</text>
-    <text x="350" y="152">Seal, publish</text>
+    <text x="350" y="112">See it first</text>
+    <text x="350" y="132">What you earn</text>
+    <text x="350" y="152">Go live</text>
   </g>
   <g stroke="var(--zz-diagram-rule)" stroke-width="1.5" fill="none">
     <path d="M146 98 H170" />
@@ -55,7 +57,7 @@ Launches on Zcash mainnet have only just opened. Start with a small collection.
     <path d="M308 98 H332" />
     <path d="M325 92 L333 98 L325 104" />
   </g>
-  <text x="12" y="192" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">Drafts save as you go. Launching makes no transaction.</text>
+  <text x="12" y="192" font-family="inherit" font-size="14" fill="var(--zz-diagram-muted)">Drafts are saved as you go. Launching costs nothing.</text>
 </svg>
 <figcaption>You can go back at any time before you launch.</figcaption>
 </figure>
@@ -112,7 +114,7 @@ You can open with an allowlist and continue with a public mint.
 <figure class="zz-figure">
 <svg viewBox="0 0 480 150" role="img" aria-labelledby="figure-mint-title" aria-describedby="figure-mint-desc" xmlns="http://www.w3.org/2000/svg">
   <title id="figure-mint-title">The steps a collector sees during a mint</title>
-  <desc id="figure-mint-desc">Six steps in two rows. Reserved, invoice, payment seen. Then payment confirmed, inscribing, delivered. After delivery the creator is paid and the order is complete. Any item not delivered is refunded in full to the address that paid.</desc>
+  <desc id="figure-mint-desc">Six steps: reserved, pay, payment seen, confirmed, inscribing, delivered. Then the creator is paid. Anything not delivered is refunded in full.</desc>
   <g fill="var(--zz-diagram-panel)" stroke="var(--zz-diagram-rule)" stroke-width="1">
     <rect x="12" y="12" width="140" height="40" />
     <rect x="170" y="12" width="140" height="40" />
@@ -123,7 +125,7 @@ You can open with an allowlist and continue with a public mint.
   <rect x="328" y="72" width="140" height="40" fill="none" stroke="var(--zz-diagram-move)" stroke-width="1.5" />
   <g font-family="inherit" font-size="14" fill="var(--zz-diagram-ink)">
     <text x="24" y="37">1 · Reserved</text>
-    <text x="182" y="37">2 · Invoice</text>
+    <text x="182" y="37">2 · Pay</text>
     <text x="340" y="37">3 · Payment seen</text>
     <text x="24" y="97">4 · Confirmed</text>
     <text x="182" y="97">5 · Inscribing</text>
