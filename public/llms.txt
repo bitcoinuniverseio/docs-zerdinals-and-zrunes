@@ -30,6 +30,7 @@ src/content/docs/.
 
 - [Pay with any wallet](https://zordinals.run/docs-zerdinals-and-zrunes/create/pay-with-any-wallet/)
 - [Inscribe a Zordinal](https://zordinals.run/docs-zerdinals-and-zrunes/create/inscribe/)
+- [Get a block number](https://zordinals.run/docs-zerdinals-and-zrunes/create/block-number/)
 - [Create tokens and collections](https://zordinals.run/docs-zerdinals-and-zrunes/create/tokens-and-collections/)
 - [Etch, mint, transfer ZRunes](https://zordinals.run/docs-zerdinals-and-zrunes/create/etch-mint-transfer/)
 - [Fees and confirmation](https://zordinals.run/docs-zerdinals-and-zrunes/create/fees/)

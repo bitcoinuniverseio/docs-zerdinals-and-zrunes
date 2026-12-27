@@ -7,6 +7,7 @@ Create inscriptions, tokens, collections, and ZRunes using either service invoic
 
 - [Pay with any wallet](/docs-zerdinals-and-zrunes/create/pay-with-any-wallet/)
 - [Inscribe a Zordinal](/docs-zerdinals-and-zrunes/create/inscribe/)
+- [Get a block number](/docs-zerdinals-and-zrunes/create/block-number/)
 - [Create tokens and collections](/docs-zerdinals-and-zrunes/create/tokens-and-collections/)
 - [Etch, mint, transfer ZRunes](/docs-zerdinals-and-zrunes/create/etch-mint-transfer/)
 - [Fees and confirmation](/docs-zerdinals-and-zrunes/create/fees/)
