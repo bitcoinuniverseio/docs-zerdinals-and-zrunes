@@ -44,7 +44,7 @@ also search your address in [Scan](https://zordinals.run/scan).
 | You sent too little | Send the missing part to the same address. |
 | The payment button is off | The line beside it says why. Your draft stays. |
 
-More help: [Interruptions and recovery](/docs-zerdinals-and-zrunes/own/recovery/)
+More help: [When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/)
 
 ## Many files at once
 

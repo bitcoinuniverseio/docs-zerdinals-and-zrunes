@@ -45,7 +45,7 @@ ZEC sitting on that output gives no hint that they are there.
 So the review screen names them. Before you sign, you see the output being
 spent and a list of everything else riding on it. If that list holds something
 you did not mean to send, stop: see
-[Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/) and
+[Keep your items safe when you spend](/docs-zerdinals-and-zrunes/own/protect/) and
 [Why one output can carry hundreds of things](/docs-zerdinals-and-zrunes/understand/ownership-and-outputs/).
 
 ## After you sign
@@ -62,7 +62,7 @@ success. If the two ever disagree, the order stops and says so instead of
 reporting a delivery nobody can verify.
 
 If something goes wrong in between, nothing is re-signed:
-[Interruptions and recovery](/docs-zerdinals-and-zrunes/own/recovery/).
+[When something was interrupted](/docs-zerdinals-and-zrunes/own/recovery/).
 
 ## When Send is unavailable
 

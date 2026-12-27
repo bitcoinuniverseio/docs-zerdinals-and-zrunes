@@ -74,5 +74,5 @@ They are specified in
 ## Related
 
 - [Safety in sixty seconds](/docs-zerdinals-and-zrunes/start/safety/)
-- [Protect asset-bearing outputs](/docs-zerdinals-and-zrunes/own/protect/)
+- [Keep your items safe when you spend](/docs-zerdinals-and-zrunes/own/protect/)
 - [Transparent and shielded](/docs-zerdinals-and-zrunes/understand/transparent-and-shielded/)

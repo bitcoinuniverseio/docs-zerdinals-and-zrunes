@@ -1,59 +1,43 @@
 ---
-title: Protect asset-bearing outputs
-description: "The pre-spend routine, the per-output verdict that fails closed while any block is unread, committed balances explained, and the recovery path when a spend goes wrong."
+title: Keep your items safe when you spend
+description: "Zordinals and ZRunes ride on your ZEC. How to see which ZEC carries something, so you never send it away by mistake."
 ---
 
-## The pre-spend routine
+A Zordinal or ZRune sits on a piece of your ZEC. Spend that piece, and the item goes with it.
 
-Before spending from any address that might hold assets:
+## Two habits that keep you safe
 
-1. **Open the address in Scan.** Every inscription, ZRune balance, and
-   ZRC-20 balance is listed against the specific output carrying it.
-2. **Check the outputs you are about to spend.** An output is spent whole;
-   everything riding on it moves together.
-   [Why one output can carry hundreds of things](/docs-zerdinals-and-zrunes/understand/ownership-and-outputs/).
-3. **Use an inscription-aware wallet** for any address that holds assets,
-   and never a general-purpose wallet that shares the same seed.
+1. **Use two addresses.** One for your items, one for the ZEC you spend.
+2. **Look before you spend.** Open your address in **Scan**. You see every item and the piece of ZEC it sits on.
 
-## The verdict that fails closed
+:::danger[Do not use an ordinary wallet for the address with your items]
+It sees only ZEC and may pay with the piece that carries your Zordinal. The same goes for another wallet with the same
+words.
+:::
 
-The indexer publishes a per-output verdict on whether an output carries an
-asset, and it names every asset on the output rather than the first one it
-finds. The product consults this verdict before any transaction it builds
-spends an output.
+## What this site does for you
 
-The verdict fails closed: while any part of the chain is unread, an output
-with nothing recorded against it is reported as **unchecked**, not as
-clear, because an output created in an unread block is indistinguishable
-from one that never carried anything. A wallet that consults the verdict
-cannot be told an unknown output is safe to spend.
+Before it builds a payment, it checks every piece of ZEC.
 
-Paying for a new inscription, ZRune or ZkMap claim does not wait for the
-whole chain. The service proves each coin it would spend on its own: either
-the record has read the block that created it and found nothing, or the
-service's node traces it back through plain ZEC to newly mined coins or a
-shielded balance. An output that cannot be proven either way is still left
-alone. [How creating is checked](/docs-zerdinals-and-zrunes/verify/coverage/).
+| It finds | Then |
+| --- | --- |
+| Nothing on it | It can be spent. |
+| An item | It is left alone. |
+| It cannot tell yet | It is left alone too. |
 
-## Committed balances
+Waiting for a check and need to create something now? Pay from a shielded balance. It is known to be free of items after one confirmation.
 
-A ZRC-20 transfer happens in two steps: inscribing the transfer sets the
-amount aside, and spending that inscription's output delivers it. Between
-the steps the amount is **committed**: still yours, not available to move
-again. Address pages show balances split into available and committed, so
-an attempted transfer that fails for insufficient balance has a visible
-explanation, and so you know a committed amount is riding on a specific
-output you should not spend casually.
+## It went wrong
 
-## What can go wrong, and how to recover
+| What you did | Where the item is |
+| --- | --- |
+| Sent it to another address of yours | It is there now. Nothing is lost. |
+| Sent it to someone else | They have it. Only they can send it back. |
+| Moved it to a shielded address | A Zordinal can no longer be followed. ZRunes are destroyed. Nobody can undo this. |
 
-| Situation | What happens | What to do |
-| --- | --- | --- |
-| You spent an asset-bearing output to a normal address | The asset moved to the first transparent output's owner | If you control the destination, nothing is lost; move it deliberately next time |
-| You spent it entirely into a shielded pool | Zordinal: tracking ended permanently. ZRune: balance burned | Nothing recovers either state; this is why the routine above exists |
-| The verdict says unchecked | Part of the chain is unread | Wait for coverage to complete; the status page shows progress. To pay for a new creation now, send ZEC from a shielded balance, which is proven at its first confirmation |
+[Transparent and shielded, in pictures](/docs-zerdinals-and-zrunes/understand/transparent-and-shielded/)
 
-## Related
+## Why is part of my ZRC-20 not available?
 
-- [Safety in sixty seconds](/docs-zerdinals-and-zrunes/start/safety/)
-- [Transparent and shielded](/docs-zerdinals-and-zrunes/understand/transparent-and-shielded/)
+You started a transfer and did not finish it. That part is set aside until you send the transfer. It is still yours, so
+do not spend the piece it sits on for something else.
