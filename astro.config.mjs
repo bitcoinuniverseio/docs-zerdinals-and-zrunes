@@ -38,6 +38,7 @@ export default defineConfig({
     '/start/grow-candidate-2026-10-24': '/docs-zerdinals-and-zrunes/start/status/',
     '/start/repair-candidate': '/docs-zerdinals-and-zrunes/start/status/',
     '/help/admin': '/docs-zerdinals-and-zrunes/help/',
+    '/own/chrome-extension': '/docs-zerdinals-and-zrunes/own/web-wallet/',
   },
   integrations: [
     starlight({
